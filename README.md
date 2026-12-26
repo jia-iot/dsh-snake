@@ -4,9 +4,7 @@
 
 ## 在线试玩
 
-[在线试玩（占位链接，GitHub Pages 部署后替换）](https://example.com/)
-
-部署完成后，请将上方链接替换为实际的 GitHub Pages 地址。
+[点击这里在线试玩贪吃蛇](https://jia-iot.github.io/dsh-snake/)
 
 ## 截图
 
